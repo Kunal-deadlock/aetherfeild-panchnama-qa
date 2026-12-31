@@ -1,0 +1,454 @@
+{
+  "generated_at": "2026-12-28T23:39:16",
+  "dataset": "ESA WorldCover 10 m 2021 v200 (Map), class 40 Cropland",
+  "resolution_m": 10,
+  "year": 2021,
+  "version": "v200",
+  "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+  "attribution": "\u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+  "tiles": {
+    "taluka_A_43QDA": {
+      "tile": "N18E072",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N18E072_Map.tif",
+      "path": ".cache\\worldcover\\v200\\2021\\ESA_WorldCover_10m_2021_v200_N18E072_Map.tif",
+      "bytes": 125766199,
+      "cached": false
+    },
+    "taluka_B_43QEA": {
+      "tile": "N18E075",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N18E075_Map.tif",
+      "path": ".cache\\worldcover\\v200\\2021\\ESA_WorldCover_10m_2021_v200_N18E075_Map.tif",
+      "bytes": 98525091,
+      "cached": false
+    }
+  },
+  "download_bytes": 224291290,
+  "crop_fraction_rule": "class 40 == cropland; sample 3x3 at UTM offsets -10, 0, +10 m",
+  "plots": {
+    "taluka_A_43QDA_plot0": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 0,
+      "lon": 74.5,
+      "lat": 18.5,
+      "tile": "N18E072",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "crop_pixels_3x3": 9,
+      "crop_fraction_3x3": 1.0,
+      "crop_fraction_1ha": 0.926,
+      "class_counts_1ha": {
+        "10": 9,
+        "40": 112
+      }
+    },
+    "taluka_A_43QDA_plot1": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 1,
+      "lon": 74.6,
+      "lat": 18.55,
+      "tile": "N18E072",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "crop_pixels_3x3": 9,
+      "crop_fraction_3x3": 1.0,
+      "crop_fraction_1ha": 0.975,
+      "class_counts_1ha": {
+        "30": 3,
+        "40": 118
+      }
+    },
+    "taluka_A_43QDA_plot2": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 2,
+      "lon": 74.7,
+      "lat": 18.6,
+      "tile": "N18E072",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "crop_pixels_3x3": 9,
+      "crop_fraction_3x3": 1.0,
+      "crop_fraction_1ha": 0.917,
+      "class_counts_1ha": {
+        "10": 10,
+        "40": 111
+      }
+    },
+    "taluka_A_43QDA_plot3": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 3,
+      "lon": 74.55,
+      "lat": 18.65,
+      "tile": "N18E072",
+      "class_grid_3x3": [
+        [
+          20,
+          20,
+          30
+        ],
+        [
+          20,
+          20,
+          30
+        ],
+        [
+          20,
+          20,
+          20
+        ]
+      ],
+      "crop_mask_3x3": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "crop_pixels_3x3": 0,
+      "crop_fraction_3x3": 0.0,
+      "crop_fraction_1ha": 0.24,
+      "class_counts_1ha": {
+        "20": 60,
+        "30": 30,
+        "40": 29,
+        "60": 2
+      }
+    },
+    "taluka_A_43QDA_plot4": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 4,
+      "lon": 74.65,
+      "lat": 18.45,
+      "tile": "N18E072",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "crop_pixels_3x3": 9,
+      "crop_fraction_3x3": 1.0,
+      "crop_fraction_1ha": 0.835,
+      "class_counts_1ha": {
+        "40": 101,
+        "80": 20
+      }
+    },
+    "taluka_B_43QEA_plot0": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 0,
+      "lon": 75.1,
+      "lat": 18.5,
+      "tile": "N18E075",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "crop_pixels_3x3": 9,
+      "crop_fraction_3x3": 1.0,
+      "crop_fraction_1ha": 0.926,
+      "class_counts_1ha": {
+        "30": 9,
+        "40": 112
+      }
+    },
+    "taluka_B_43QEA_plot1": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 1,
+      "lon": 75.2,
+      "lat": 18.55,
+      "tile": "N18E075",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          50,
+          40,
+          40
+        ],
+        [
+          50,
+          50,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "crop_pixels_3x3": 6,
+      "crop_fraction_3x3": 0.667,
+      "crop_fraction_1ha": 0.595,
+      "class_counts_1ha": {
+        "30": 2,
+        "40": 72,
+        "50": 47
+      }
+    },
+    "taluka_B_43QEA_plot2": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 2,
+      "lon": 75.3,
+      "lat": 18.6,
+      "tile": "N18E075",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          30
+        ],
+        [
+          40,
+          40,
+          30
+        ],
+        [
+          40,
+          40,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "crop_pixels_3x3": 7,
+      "crop_fraction_3x3": 0.778,
+      "crop_fraction_1ha": 0.727,
+      "class_counts_1ha": {
+        "30": 33,
+        "40": 88
+      }
+    },
+    "taluka_B_43QEA_plot3": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 3,
+      "lon": 75.15,
+      "lat": 18.65,
+      "tile": "N18E075",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          10,
+          10,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "crop_pixels_3x3": 7,
+      "crop_fraction_3x3": 0.778,
+      "crop_fraction_1ha": 0.653,
+      "class_counts_1ha": {
+        "10": 28,
+        "20": 13,
+        "30": 1,
+        "40": 79
+      }
+    },
+    "taluka_B_43QEA_plot4": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 4,
+      "lon": 75.25,
+      "lat": 18.45,
+      "tile": "N18E075",
+      "class_grid_3x3": [
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ],
+        [
+          40,
+          40,
+          40
+        ]
+      ],
+      "crop_mask_3x3": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "crop_pixels_3x3": 9,
+      "crop_fraction_3x3": 1.0,
+      "crop_fraction_1ha": 0.917,
+      "class_counts_1ha": {
+        "10": 10,
+        "40": 111
+      }
+    }
+  }
+}

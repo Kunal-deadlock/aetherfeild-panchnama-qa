@@ -1,0 +1,9 @@
+claim_id,field_loss_pct,field_finding,notes
+SYNTHETIC-CLAIM-0001,10,loss_not_confirmed,SYNTHETIC: claim overstated, field found little loss
+SYNTHETIC-CLAIM-0002,5,loss_not_confirmed,SYNTHETIC: claim low, accurate
+SYNTHETIC-CLAIM-0003,85,loss_confirmed,SYNTHETIC: claim accurate, significant loss
+SYNTHETIC-CLAIM-0004,45,partial,SYNTHETIC: partial match
+SYNTHETIC-CLAIM-0005,10,loss_not_confirmed,SYNTHETIC: crop absent, claim overstated
+SYNTHETIC-CLAIM-0006,30,loss_confirmed,SYNTHETIC: claim accurate
+SYNTHETIC-CLAIM-0007,20,loss_not_confirmed,SYNTHETIC: claim overstated
+SYNTHETIC-CLAIM-0008,5,loss_not_confirmed,SYNTHETIC: claim low, accurate

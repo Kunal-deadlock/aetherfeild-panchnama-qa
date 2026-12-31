@@ -1,0 +1,127 @@
+{
+  "type": "FeatureCollection",
+  "name": "SYNTHETIC_claims",
+  "description": "SYNTHETIC sample claims for AetherField — LOCAL-ONLY, FICTIONAL DATA. Not real farmers, plots, or events.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [74.50, 18.50]},
+      "properties": {
+        "claim_id": "SYNTHETIC-CLAIM-0001",
+        "plot_id": "SYNTHETIC-PLOT-0001",
+        "crop": "soybean",
+        "season": "kharif",
+        "claimed_loss_pct": 60,
+        "taluka": "SOLAPUR",
+        "village": "SYNTHETIC-VILLAGE-01",
+        "district": "SOLAPUR",
+        "claim_date": "2026-07-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [74.60, 18.55]},
+      "properties": {
+        "claim_id": "SYNTHETIC-CLAIM-0002",
+        "plot_id": "SYNTHETIC-PLOT-0002",
+        "crop": "soybean",
+        "season": "kharif",
+        "claimed_loss_pct": 20,
+        "taluka": "SOLAPUR",
+        "village": "SYNTHETIC-VILLAGE-01",
+        "district": "SOLAPUR",
+        "claim_date": "2026-07-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [74.70, 18.60]},
+      "properties": {
+        "claim_id": "SYNTHETIC-CLAIM-0003",
+        "plot_id": "SYNTHETIC-PLOT-0003",
+        "crop": "cotton",
+        "season": "kharif",
+        "claimed_loss_pct": 80,
+        "taluka": "SOLAPUR",
+        "village": "SYNTHETIC-VILLAGE-02",
+        "district": "SOLAPUR",
+        "claim_date": "2026-06-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [74.75, 18.65]},
+      "properties": {
+        "claim_id": "SYNTHETIC-CLAIM-0004",
+        "plot_id": "SYNTHETIC-PLOT-0004",
+        "crop": "wheat",
+        "season": "rabi",
+        "claimed_loss_pct": 40,
+        "taluka": "SOLAPUR",
+        "village": "SYNTHETIC-VILLAGE-02",
+        "district": "SOLAPUR",
+        "claim_date": "2026-11-10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [74.80, 18.70]},
+      "properties": {
+        "claim_id": "SYNTHETIC-CLAIM-0005",
+        "plot_id": "SYNTHETIC-PLOT-0005",
+        "crop": "gram",
+        "season": "rabi",
+        "claimed_loss_pct": 70,
+        "taluka": "SOLAPUR",
+        "village": "SYNTHETIC-VILLAGE-03",
+        "district": "SOLAPUR",
+        "claim_date": "2026-11-05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Polygon", "coordinates": [[[74.55, 18.55], [74.60, 18.55], [74.60, 18.60], [74.55, 18.60], [74.55, 18.55]]]},
+      "properties": {
+        "claim_id": "SYNTHETIC-CLAIM-0006",
+        "plot_id": "SYNTHETIC-PLOT-0006",
+        "crop": "sorghum",
+        "season": "kharif",
+        "claimed_loss_pct": 35,
+        "taluka": "SOLAPUR",
+        "village": "SYNTHETIC-VILLAGE-03",
+        "district": "SOLAPUR",
+        "claim_date": "2026-07-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [75.00, 19.00]},
+      "properties": {
+        "claim_id": "SYNTHETIC-CLAIM-0007",
+        "plot_id": "SYNTHETIC-PLOT-0007",
+        "crop": "cotton",
+        "season": "kharif",
+        "claimed_loss_pct": 55,
+        "taluka": "SOLAPUR",
+        "village": "SYNTHETIC-VILLAGE-04",
+        "district": "SOLAPUR",
+        "claim_date": "2026-06-25"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [75.10, 19.10]},
+      "properties": {
+        "claim_id": "SYNTHETIC-CLAIM-0008",
+        "plot_id": "SYNTHETIC-PLOT-0008",
+        "crop": "soybean",
+        "season": "kharif",
+        "claimed_loss_pct": 15,
+        "taluka": "SOLAPUR",
+        "village": "SYNTHETIC-VILLAGE-04",
+        "district": "SOLAPUR",
+        "claim_date": "2026-07-20"
+      }
+    }
+  ]
+}

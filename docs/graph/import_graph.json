@@ -1,0 +1,904 @@
+{
+  "tool": "scripts/import_graph.py (stdlib ast)",
+  "generated": "2026-12-31",
+  "scope": "backend/app/**/*.py",
+  "modules": {
+    "app": {
+      "path": "backend/app/__init__.py",
+      "is_package": true,
+      "imports": [
+        "app.main"
+      ],
+      "external": [],
+      "imported_by": []
+    },
+    "app.adapters": {
+      "path": "backend/app/adapters/__init__.py",
+      "is_package": true,
+      "imports": [
+        "app.adapters.base",
+        "app.adapters.chirps",
+        "app.adapters.chirps_live",
+        "app.adapters.era5",
+        "app.adapters.nisar",
+        "app.adapters.sentinel1",
+        "app.adapters.sentinel1_cog",
+        "app.adapters.sentinel2",
+        "app.adapters.sentinel2_cog",
+        "app.adapters.sentinel2_live",
+        "app.adapters.sentinel2_statistical",
+        "app.deps"
+      ],
+      "external": [
+        "__future__"
+      ],
+      "imported_by": [
+        "app.main"
+      ]
+    },
+    "app.adapters.base": {
+      "path": "backend/app/adapters/base.py",
+      "is_package": false,
+      "imports": [],
+      "external": [
+        "__future__",
+        "abc",
+        "dataclasses",
+        "datetime",
+        "numpy",
+        "os",
+        "pathlib",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters",
+        "app.adapters.chirps",
+        "app.adapters.chirps_live",
+        "app.adapters.era5",
+        "app.adapters.nisar",
+        "app.adapters.sentinel1",
+        "app.adapters.sentinel1_cog",
+        "app.adapters.sentinel2",
+        "app.adapters.sentinel2_cog",
+        "app.adapters.sentinel2_live",
+        "app.adapters.sentinel2_statistical"
+      ]
+    },
+    "app.adapters.chirps": {
+      "path": "backend/app/adapters/chirps.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "numpy",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters",
+        "app.adapters.chirps_live"
+      ]
+    },
+    "app.adapters.chirps_live": {
+      "path": "backend/app/adapters/chirps_live.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base",
+        "app.adapters.chirps",
+        "app.adapters.geo",
+        "app.adapters.http",
+        "app.deps"
+      ],
+      "external": [
+        "__future__",
+        "calendar",
+        "concurrent",
+        "contextlib",
+        "dataclasses",
+        "datetime",
+        "hashlib",
+        "json",
+        "math",
+        "numpy",
+        "pathlib",
+        "rasterio",
+        "threading",
+        "time",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters",
+        "app.tools.chirps_normal",
+        "app.tools.s2_baseline_build"
+      ]
+    },
+    "app.adapters.era5": {
+      "path": "backend/app/adapters/era5.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "numpy",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters"
+      ]
+    },
+    "app.adapters.geo": {
+      "path": "backend/app/adapters/geo.py",
+      "is_package": false,
+      "imports": [],
+      "external": [
+        "__future__",
+        "rasterio",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters.chirps_live",
+        "app.adapters.sentinel1_cog",
+        "app.adapters.sentinel2_cog",
+        "app.adapters.sentinel2_live"
+      ]
+    },
+    "app.adapters.http": {
+      "path": "backend/app/adapters/http.py",
+      "is_package": false,
+      "imports": [
+        "app.deps"
+      ],
+      "external": [
+        "__future__",
+        "hashlib",
+        "httpx",
+        "json",
+        "pathlib",
+        "time",
+        "typing",
+        "urllib"
+      ],
+      "imported_by": [
+        "app.adapters.chirps_live",
+        "app.adapters.sentinel1_cog",
+        "app.adapters.sentinel2_cog",
+        "app.adapters.sentinel2_live",
+        "app.adapters.sentinel2_statistical",
+        "app.tools.live_check_s2",
+        "app.tools.worldcover_mask"
+      ]
+    },
+    "app.adapters.nisar": {
+      "path": "backend/app/adapters/nisar.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "numpy",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters"
+      ]
+    },
+    "app.adapters.sentinel1": {
+      "path": "backend/app/adapters/sentinel1.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "numpy",
+        "rasterio",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters",
+        "app.adapters.sentinel1_cog"
+      ]
+    },
+    "app.adapters.sentinel1_cog": {
+      "path": "backend/app/adapters/sentinel1_cog.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base",
+        "app.adapters.geo",
+        "app.adapters.http",
+        "app.adapters.sentinel1",
+        "app.deps"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "hashlib",
+        "json",
+        "math",
+        "numpy",
+        "pathlib",
+        "rasterio",
+        "time",
+        "typing",
+        "xml"
+      ],
+      "imported_by": [
+        "app.adapters"
+      ]
+    },
+    "app.adapters.sentinel2": {
+      "path": "backend/app/adapters/sentinel2.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "hashlib",
+        "numpy",
+        "pathlib",
+        "rasterio",
+        "shapely",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters",
+        "app.adapters.sentinel2_cog",
+        "app.adapters.sentinel2_live",
+        "app.adapters.sentinel2_statistical",
+        "app.main",
+        "app.tools.s2_baseline_build"
+      ]
+    },
+    "app.adapters.sentinel2_cog": {
+      "path": "backend/app/adapters/sentinel2_cog.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base",
+        "app.adapters.geo",
+        "app.adapters.http",
+        "app.adapters.sentinel2",
+        "app.adapters.sentinel2_live",
+        "app.deps"
+      ],
+      "external": [
+        "__future__",
+        "affine",
+        "datetime",
+        "hashlib",
+        "json",
+        "numpy",
+        "pathlib",
+        "rasterio",
+        "time",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters",
+        "app.tools.s2_baseline_build",
+        "app.tools.s2_cog_check",
+        "app.tools.s2_route_compare"
+      ]
+    },
+    "app.adapters.sentinel2_live": {
+      "path": "backend/app/adapters/sentinel2_live.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base",
+        "app.adapters.geo",
+        "app.adapters.http",
+        "app.adapters.sentinel2",
+        "app.deps"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "hashlib",
+        "json",
+        "numpy",
+        "pathlib",
+        "rasterio",
+        "re",
+        "time",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters",
+        "app.adapters.sentinel2_cog",
+        "app.tools.live_check_s2",
+        "app.tools.s2_baseline_build",
+        "app.tools.s2_route_compare"
+      ]
+    },
+    "app.adapters.sentinel2_statistical": {
+      "path": "backend/app/adapters/sentinel2_statistical.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.base",
+        "app.adapters.http",
+        "app.adapters.sentinel2",
+        "app.deps"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "hashlib",
+        "json",
+        "time",
+        "typing"
+      ],
+      "imported_by": [
+        "app.adapters"
+      ]
+    },
+    "app.deps": {
+      "path": "backend/app/deps.py",
+      "is_package": false,
+      "imports": [],
+      "external": [
+        "pydantic_settings"
+      ],
+      "imported_by": [
+        "app.adapters",
+        "app.adapters.chirps_live",
+        "app.adapters.http",
+        "app.adapters.sentinel1_cog",
+        "app.adapters.sentinel2_cog",
+        "app.adapters.sentinel2_live",
+        "app.adapters.sentinel2_statistical",
+        "app.indicators",
+        "app.main",
+        "app.scoring",
+        "app.tools.chirps_normal",
+        "app.tools.live_check_s2",
+        "app.tools.s2_baseline_build"
+      ]
+    },
+    "app.export": {
+      "path": "backend/app/export.py",
+      "is_package": false,
+      "imports": [
+        "app.main",
+        "app.schema"
+      ],
+      "external": [
+        "__future__",
+        "argparse",
+        "csv",
+        "json",
+        "pathlib"
+      ],
+      "imported_by": []
+    },
+    "app.indicators": {
+      "path": "backend/app/indicators/__init__.py",
+      "is_package": true,
+      "imports": [
+        "app.deps",
+        "app.schema"
+      ],
+      "external": [
+        "__future__",
+        "datetime",
+        "json",
+        "numpy",
+        "typing"
+      ],
+      "imported_by": [
+        "app.main"
+      ]
+    },
+    "app.main": {
+      "path": "backend/app/main.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters",
+        "app.adapters.sentinel2",
+        "app.deps",
+        "app.indicators",
+        "app.schema",
+        "app.scoring",
+        "app.validation"
+      ],
+      "external": [
+        "__future__",
+        "csv",
+        "datetime",
+        "fastapi",
+        "json",
+        "logging",
+        "numpy",
+        "pathlib"
+      ],
+      "imported_by": [
+        "app",
+        "app.export"
+      ]
+    },
+    "app.schema": {
+      "path": "backend/app/schema.py",
+      "is_package": false,
+      "imports": [],
+      "external": [
+        "datetime",
+        "enum",
+        "pydantic",
+        "typing"
+      ],
+      "imported_by": [
+        "app.export",
+        "app.indicators",
+        "app.main",
+        "app.scoring",
+        "app.validation"
+      ]
+    },
+    "app.scoring": {
+      "path": "backend/app/scoring/__init__.py",
+      "is_package": true,
+      "imports": [
+        "app.deps",
+        "app.schema"
+      ],
+      "external": [
+        "__future__"
+      ],
+      "imported_by": [
+        "app.main"
+      ]
+    },
+    "app.tools": {
+      "path": "backend/app/tools/__init__.py",
+      "is_package": true,
+      "imports": [],
+      "external": [],
+      "imported_by": []
+    },
+    "app.tools.chirps_normal": {
+      "path": "backend/app/tools/chirps_normal.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.chirps_live",
+        "app.deps"
+      ],
+      "external": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "json",
+        "math",
+        "pathlib",
+        "sys",
+        "time",
+        "typing"
+      ],
+      "imported_by": []
+    },
+    "app.tools.live_check_s2": {
+      "path": "backend/app/tools/live_check_s2.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.http",
+        "app.adapters.sentinel2_live",
+        "app.deps"
+      ],
+      "external": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "json",
+        "pathlib",
+        "rasterio",
+        "sys",
+        "time",
+        "typing"
+      ],
+      "imported_by": []
+    },
+    "app.tools.s2_baseline_build": {
+      "path": "backend/app/tools/s2_baseline_build.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.chirps_live",
+        "app.adapters.sentinel2",
+        "app.adapters.sentinel2_cog",
+        "app.adapters.sentinel2_live",
+        "app.deps",
+        "app.tools.worldcover_mask"
+      ],
+      "external": [
+        "__future__",
+        "argparse",
+        "concurrent",
+        "datetime",
+        "json",
+        "math",
+        "numpy",
+        "pathlib",
+        "rasterio",
+        "time",
+        "typing"
+      ],
+      "imported_by": [
+        "app.tools.worldcover_mask"
+      ]
+    },
+    "app.tools.s2_cog_check": {
+      "path": "backend/app/tools/s2_cog_check.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.sentinel2_cog"
+      ],
+      "external": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "json",
+        "math",
+        "pathlib",
+        "sys",
+        "time",
+        "typing"
+      ],
+      "imported_by": []
+    },
+    "app.tools.s2_route_compare": {
+      "path": "backend/app/tools/s2_route_compare.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.sentinel2_cog",
+        "app.adapters.sentinel2_live"
+      ],
+      "external": [
+        "__future__",
+        "argparse",
+        "datetime",
+        "json",
+        "sys"
+      ],
+      "imported_by": []
+    },
+    "app.tools.worldcover_mask": {
+      "path": "backend/app/tools/worldcover_mask.py",
+      "is_package": false,
+      "imports": [
+        "app.adapters.http",
+        "app.tools.s2_baseline_build"
+      ],
+      "external": [
+        "__future__",
+        "httpx",
+        "json",
+        "numpy",
+        "pathlib",
+        "rasterio",
+        "time"
+      ],
+      "imported_by": [
+        "app.tools.s2_baseline_build"
+      ]
+    },
+    "app.validation": {
+      "path": "backend/app/validation/__init__.py",
+      "is_package": true,
+      "imports": [
+        "app.schema"
+      ],
+      "external": [
+        "__future__",
+        "dataclasses",
+        "typing"
+      ],
+      "imported_by": [
+        "app.main"
+      ]
+    }
+  },
+  "edges": [
+    [
+      "app",
+      "app.main"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.chirps"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.chirps_live"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.era5"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.nisar"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.sentinel1"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.sentinel1_cog"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.sentinel2"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.sentinel2_cog"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.sentinel2_live"
+    ],
+    [
+      "app.adapters",
+      "app.adapters.sentinel2_statistical"
+    ],
+    [
+      "app.adapters",
+      "app.deps"
+    ],
+    [
+      "app.adapters.chirps",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.chirps_live",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.chirps_live",
+      "app.adapters.chirps"
+    ],
+    [
+      "app.adapters.chirps_live",
+      "app.adapters.geo"
+    ],
+    [
+      "app.adapters.chirps_live",
+      "app.adapters.http"
+    ],
+    [
+      "app.adapters.chirps_live",
+      "app.deps"
+    ],
+    [
+      "app.adapters.era5",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.http",
+      "app.deps"
+    ],
+    [
+      "app.adapters.nisar",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.sentinel1",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.sentinel1_cog",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.sentinel1_cog",
+      "app.adapters.geo"
+    ],
+    [
+      "app.adapters.sentinel1_cog",
+      "app.adapters.http"
+    ],
+    [
+      "app.adapters.sentinel1_cog",
+      "app.adapters.sentinel1"
+    ],
+    [
+      "app.adapters.sentinel1_cog",
+      "app.deps"
+    ],
+    [
+      "app.adapters.sentinel2",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.sentinel2_cog",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.sentinel2_cog",
+      "app.adapters.geo"
+    ],
+    [
+      "app.adapters.sentinel2_cog",
+      "app.adapters.http"
+    ],
+    [
+      "app.adapters.sentinel2_cog",
+      "app.adapters.sentinel2"
+    ],
+    [
+      "app.adapters.sentinel2_cog",
+      "app.adapters.sentinel2_live"
+    ],
+    [
+      "app.adapters.sentinel2_cog",
+      "app.deps"
+    ],
+    [
+      "app.adapters.sentinel2_live",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.sentinel2_live",
+      "app.adapters.geo"
+    ],
+    [
+      "app.adapters.sentinel2_live",
+      "app.adapters.http"
+    ],
+    [
+      "app.adapters.sentinel2_live",
+      "app.adapters.sentinel2"
+    ],
+    [
+      "app.adapters.sentinel2_live",
+      "app.deps"
+    ],
+    [
+      "app.adapters.sentinel2_statistical",
+      "app.adapters.base"
+    ],
+    [
+      "app.adapters.sentinel2_statistical",
+      "app.adapters.http"
+    ],
+    [
+      "app.adapters.sentinel2_statistical",
+      "app.adapters.sentinel2"
+    ],
+    [
+      "app.adapters.sentinel2_statistical",
+      "app.deps"
+    ],
+    [
+      "app.export",
+      "app.main"
+    ],
+    [
+      "app.export",
+      "app.schema"
+    ],
+    [
+      "app.indicators",
+      "app.deps"
+    ],
+    [
+      "app.indicators",
+      "app.schema"
+    ],
+    [
+      "app.main",
+      "app.adapters"
+    ],
+    [
+      "app.main",
+      "app.adapters.sentinel2"
+    ],
+    [
+      "app.main",
+      "app.deps"
+    ],
+    [
+      "app.main",
+      "app.indicators"
+    ],
+    [
+      "app.main",
+      "app.schema"
+    ],
+    [
+      "app.main",
+      "app.scoring"
+    ],
+    [
+      "app.main",
+      "app.validation"
+    ],
+    [
+      "app.scoring",
+      "app.deps"
+    ],
+    [
+      "app.scoring",
+      "app.schema"
+    ],
+    [
+      "app.tools.chirps_normal",
+      "app.adapters.chirps_live"
+    ],
+    [
+      "app.tools.chirps_normal",
+      "app.deps"
+    ],
+    [
+      "app.tools.live_check_s2",
+      "app.adapters.http"
+    ],
+    [
+      "app.tools.live_check_s2",
+      "app.adapters.sentinel2_live"
+    ],
+    [
+      "app.tools.live_check_s2",
+      "app.deps"
+    ],
+    [
+      "app.tools.s2_baseline_build",
+      "app.adapters.chirps_live"
+    ],
+    [
+      "app.tools.s2_baseline_build",
+      "app.adapters.sentinel2"
+    ],
+    [
+      "app.tools.s2_baseline_build",
+      "app.adapters.sentinel2_cog"
+    ],
+    [
+      "app.tools.s2_baseline_build",
+      "app.adapters.sentinel2_live"
+    ],
+    [
+      "app.tools.s2_baseline_build",
+      "app.deps"
+    ],
+    [
+      "app.tools.s2_baseline_build",
+      "app.tools.worldcover_mask"
+    ],
+    [
+      "app.tools.s2_cog_check",
+      "app.adapters.sentinel2_cog"
+    ],
+    [
+      "app.tools.s2_route_compare",
+      "app.adapters.sentinel2_cog"
+    ],
+    [
+      "app.tools.s2_route_compare",
+      "app.adapters.sentinel2_live"
+    ],
+    [
+      "app.tools.worldcover_mask",
+      "app.adapters.http"
+    ],
+    [
+      "app.tools.worldcover_mask",
+      "app.tools.s2_baseline_build"
+    ],
+    [
+      "app.validation",
+      "app.schema"
+    ]
+  ],
+  "missing": []
+}

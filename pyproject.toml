@@ -1,0 +1,20 @@
+[project]
+name = "aetherfield"
+version = "0.1.0"
+description = "Research prototype for evidence quality assurance of drought crop-loss claims in Maharashtra, India."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["dashboard/leaflet"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/diagnostics/*.py" = ["E402"]
+
+[tool.ruff.format]
+quote-style = "double"

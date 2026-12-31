@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AetherField — Review Dashboard</title>
+  <link rel="stylesheet" href="leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1 data-i18n="title">AetherField — Review Dashboard</h1>
+      <p class="sub" data-i18n="subtitle">Evidence QA for drought crop-loss claims. Flags for human review only.</p>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="lang-en" type="button" class="active">English</button>
+      <button id="lang-mr" type="button">मराठी</button>
+    </div>
+  </header>
+
+  <div class="banner" data-i18n="synthetic">SYNTHETIC / OFFLINE SAMPLE — all data here is fictional and read from offline sample rasters. Not real evidence.</div>
+  <div class="banner warn" data-i18n="noDecision">Flags only. This tool never approves or rejects a claim.</div>
+  <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+
+  <main class="layout">
+    <section class="left">
+      <div class="card map-card">
+        <div id="map" aria-label="Plot map"></div>
+        <p class="hint" data-i18n="map_note">Offline map: no basemap tiles. Markers are from local SYNTHETIC data.</p>
+      </div>
+
+      <div class="card">
+        <h2 data-i18n="filters">Filters</h2>
+        <div class="filters">
+          <label><span data-i18n="f_taluka">Taluka</span>
+            <select id="f-taluka"></select>
+          </label>
+          <label><span data-i18n="f_village">Village</span>
+            <select id="f-village"></select>
+          </label>
+          <label><span data-i18n="f_season">Season</span>
+            <select id="f-season"></select>
+          </label>
+          <label><span data-i18n="f_crop">Crop</span>
+            <select id="f-crop"></select>
+          </label>
+          <label><span data-i18n="f_confidence">Confidence</span>
+            <select id="f-confidence"></select>
+          </label>
+          <label class="check"><input type="checkbox" id="f-flagged"> <span data-i18n="f_flagged">Flagged only</span></label>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row-head">
+          <h2 data-i18n="queue">Ranked review queue</h2>
+          <button id="export-csv" type="button" data-i18n="export_csv">Export queue CSV</button>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Queue">
+          <button id="tab-scored" type="button" role="tab" class="active" data-i18n="queue_scored">Scored queue</button>
+          <button id="tab-no-evidence" type="button" role="tab" data-i18n="queue_no_evidence">No evidence (context only)</button>
+        </div>
+        <p class="hint" data-i18n="rank_note">Ranked by flagged, then review priority, then gap size.</p>
+        <p id="count" class="hint" role="status" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table id="queue">
+            <thead>
+              <tr>
+                <th data-i18n="col_rank">#</th>
+                <th data-i18n="col_claim">Claim</th>
+                <th data-i18n="col_subreason">Sub-reason</th>
+                <th data-i18n="col_scene_date">Scene date</th>
+                <th data-i18n="col_scene_age">Scene age</th>
+                <th data-i18n="col_crop">Crop / season</th>
+                <th data-i18n="col_village">Village</th>
+                <th data-i18n="col_claimed">Claimed loss %</th>
+                <th data-i18n="col_esi">Evidence stress</th>
+                <th data-i18n="col_peer">Peer pct</th>
+                <th data-i18n="col_conf">Confidence</th>
+                <th data-i18n="col_priority">Review priority</th>
+                <th data-i18n="col_flag">Flagged</th>
+              </tr>
+            </thead>
+            <tbody id="queue-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <aside class="card detail-card">
+      <h2 data-i18n="detail">Plot detail</h2>
+      <div id="detail"></div>
+    </aside>
+  </main>
+
+  <script src="leaflet/leaflet.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

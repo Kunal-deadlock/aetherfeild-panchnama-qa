@@ -1,0 +1,27 @@
+# Secrets and local configuration
+.env
+backend/.env
+*.pem
+*.key
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Local adapter caches, exports, and run outputs
+backend/.cache/
+backend/.cache_probe/
+backend/exports/
+.cache/
+.cache_probe/
+**/s2_baseline_c1_runs/
+
+# Local data and OS files
+.DS_Store
+Thumbs.db
+*.log

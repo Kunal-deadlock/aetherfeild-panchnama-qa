@@ -1,0 +1,837 @@
+{
+  "stage": "Stage 0",
+  "recorded_at": "2026-12-31",
+  "scripts": {
+    "a02_geolocation": "scripts/diagnostics/a02_geolocation.py",
+    "multipoint_geolocation": "scripts/diagnostics/multipoint_geolocation.py",
+    "rtc_catalogue_check": "scripts/diagnostics/rtc_catalogue_check.py",
+    "validate_baseline_years": "scripts/diagnostics/validate_baseline_years.py"
+  },
+  "a02_geolocation": {
+    "offline": {
+      "a02_lon_lat": [
+        74.6,
+        18.55
+      ],
+      "predicted_row_col": [
+        3290.785,
+        11369.289
+      ],
+      "dc_point_74_5_18_5_predicted_row_col": [
+        4020.746,
+        12305.686
+      ],
+      "recorded_dn_point_row_col": [
+        4021,
+        12306
+      ],
+      "error_px": 0.404,
+      "worldcover_3x3_class": 40,
+      "worldcover_crop_fraction": 1.0,
+      "worldcover_1ha_crop_fraction": 0.97
+    },
+    "live": {
+      "item_id": "S1D_IW_GRDH_1SDV_20260901T005430_20260901T005455_004377_008165",
+      "gcp_count": 210,
+      "predicted_row_col_matches_recorded": true
+    }
+  },
+  "multipoint_geolocation": {
+    "offline": {
+      "full_roundtrip_points": 210,
+      "max_error_px": 0.0,
+      "mean_error_px": 0.0,
+      "pilot_points": 10
+    },
+    "live": {
+      "item_id": "S1D_IW_GRDH_1SDV_20260901T005430_20260901T005455_004377_008165",
+      "gcp_count": 210,
+      "full_roundtrip_points": 210,
+      "max_error_px": 0.0,
+      "mean_error_px": 0.0
+    },
+    "note": "GCP round-trip is an interpolation self-consistency check of the solver, not absolute geolocation accuracy."
+  },
+  "rtc_catalogue_check": {
+    "source": "Planetary Computer STAC collection sentinel-1-rtc",
+    "window": "2017-01-01..2026-12-31",
+    "taluka_A_43QDA": {
+      "items": 250,
+      "first_item": "S1D_IW_GRDH_1SDV_20261230T005428_20261230T005453_006127_00BE09_rtc",
+      "assets": [
+        "vv",
+        "vh"
+      ],
+      "proj_code": "EPSG:32643"
+    },
+    "taluka_B_43QEA": {
+      "items": 675,
+      "first_item": "S1D_IW_GRDH_1SDV_20261230T005428_20261230T005453_006127_00BE09_rtc",
+      "assets": [
+        "vv",
+        "vh"
+      ],
+      "proj_code": "EPSG:32643"
+    },
+    "note": "catalogue only; no raster read, no account"
+  },
+  "validate_baseline_years_taluka_A": {
+    "earth_search_c1_kharif": {
+      "2022": 0,
+      "2024": 18
+    },
+    "cdse_stac_kharif": {
+      "2022": 18,
+      "2024": 18
+    },
+    "conclusion": "2022 is an Earth Search c1 coverage gap (CDSE has scenes); 2024 has scenes on both sources and was excluded from the baseline because only 3 distinct clear dates were found (<4 required)"
+  },
+  "test_cohort": {
+    "claim_date": "2026-09-09",
+    "output_file": "live run output (not committed; see README diagnostics)",
+    "elapsed_s_warm": 45.6,
+    "cache_bytes_added_on_final_run": 0,
+    "stage0_scl_window_cache_bytes": 1034704,
+    "stage0_scl_window_cache_files": 465,
+    "counts": {
+      "records": 20,
+      "not_scored_no_cropland": 1,
+      "scored": 7,
+      "no_evidence": 12,
+      "flagged": 0
+    },
+    "rows": [
+      {
+        "claim_id": "TEST-A-01",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": 0.5361,
+        "queue": "SCORED",
+        "percentile": 50.0,
+        "flagged": false,
+        "reasons": [
+          "CLAIM_OVERSTATES",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.86
+      },
+      {
+        "claim_id": "TEST-A-02",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": 0.1701,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "CROP_NOT_DETECTED",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.86
+      },
+      {
+        "claim_id": "TEST-A-03",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": 0.1872,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "CROP_NOT_DETECTED",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.04
+      },
+      {
+        "claim_id": "TEST-A-04",
+        "scene_date": null,
+        "age_days": null,
+        "ndvi": null,
+        "queue": null,
+        "percentile": null,
+        "flagged": null,
+        "reasons": [],
+        "seconds": null,
+        "note": "not scored (no cropland)"
+      },
+      {
+        "claim_id": "TEST-A-05",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.07
+      },
+      {
+        "claim_id": "TEST-A-06",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.02
+      },
+      {
+        "claim_id": "TEST-A-07",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.88
+      },
+      {
+        "claim_id": "TEST-A-08",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": 0.5064,
+        "queue": "SCORED",
+        "percentile": 50.0,
+        "flagged": false,
+        "reasons": [
+          "CLAIM_OVERSTATES",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.12
+      },
+      {
+        "claim_id": "TEST-A-09",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": 0.2856,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "CROP_NOT_DETECTED",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.97
+      },
+      {
+        "claim_id": "TEST-A-10",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.99
+      },
+      {
+        "claim_id": "TEST-B-01",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.99
+      },
+      {
+        "claim_id": "TEST-B-02",
+        "scene_date": "2026-08-21",
+        "age_days": 19,
+        "ndvi": 0.6657,
+        "queue": "SCORED",
+        "percentile": 50.0,
+        "flagged": false,
+        "reasons": [
+          "CLAIM_OVERSTATES",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.99
+      },
+      {
+        "claim_id": "TEST-B-03",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.94
+      },
+      {
+        "claim_id": "TEST-B-04",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.06
+      },
+      {
+        "claim_id": "TEST-B-05",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": 0.4186,
+        "queue": "SCORED",
+        "percentile": 50.0,
+        "flagged": false,
+        "reasons": [
+          "CLAIM_OVERSTATES",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.05
+      },
+      {
+        "claim_id": "TEST-B-06",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.12
+      },
+      {
+        "claim_id": "TEST-B-07",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": null,
+        "queue": "NO_EVIDENCE",
+        "percentile": null,
+        "flagged": false,
+        "reasons": [
+          "INSUFFICIENT_EVIDENCE",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.13
+      },
+      {
+        "claim_id": "TEST-B-08",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": 0.3464,
+        "queue": "SCORED",
+        "percentile": 50.0,
+        "flagged": false,
+        "reasons": [
+          "CLAIM_OVERSTATES",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.0
+      },
+      {
+        "claim_id": "TEST-B-09",
+        "scene_date": "2026-09-05",
+        "age_days": 4,
+        "ndvi": 0.5283,
+        "queue": "SCORED",
+        "percentile": 50.0,
+        "flagged": false,
+        "reasons": [
+          "CLAIM_OVERSTATES",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 1.03
+      },
+      {
+        "claim_id": "TEST-B-10",
+        "scene_date": "2026-08-21",
+        "age_days": 19,
+        "ndvi": 0.5146,
+        "queue": "SCORED",
+        "percentile": 50.0,
+        "flagged": false,
+        "reasons": [
+          "CLAIM_OVERSTATES",
+          "RAINFALL_DEFICIT"
+        ],
+        "seconds": 0.94
+      }
+    ]
+  },
+  "rtc_plot_check": {
+    "recorded": "2026-12-31",
+    "mode": "live",
+    "item": {
+      "id": "S1D_IW_GRDH_1SDV_20260901T005430_20260901T005455_004377_008165_rtc",
+      "collection": "sentinel-1-rtc",
+      "collection_title": "Sentinel 1 Radiometrically Terrain Corrected (RTC)",
+      "processing": "Radiometrically Terrain Corrected (RTC) product derived from ESA Sentinel-1 GRD Level-1; RTC processing by Catalyst; item asset description: Terrain-corrected gamma naught values of signal transmitted with vertical polarization and received with vertical polarization with radiometric terrain correction applied.",
+      "backscatter_units": "linear gamma naught (terrain-corrected backscatter power), float32; dB = 10*log10(value)",
+      "product_type": "GRD",
+      "processing_level": "1",
+      "proj_code": "EPSG:32643",
+      "pixel_spacing_m": 10,
+      "asset_data_type": "float32",
+      "asset_nodata": -32768,
+      "asset_spatial_resolution_m": 10
+    },
+    "plots": {
+      "TEST-A-02": {
+        "lon_lat": [
+          74.6,
+          18.55
+        ],
+        "window": [
+          5583,
+          16097,
+          768,
+          768
+        ],
+        "props": {
+          "width": 28256,
+          "height": 21570,
+          "crs": "EPSG:32643",
+          "transform": [
+            10.0,
+            0.0,
+            292970.0,
+            0.0,
+            -10.0,
+            2110760.0
+          ],
+          "dtype": "float32",
+          "nodata": -32768.0,
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        "bytes": 5144550,
+        "range_requests": 4,
+        "seconds": 13.69,
+        "gamma0_5x5": {
+          "linear_min": 0.0891,
+          "linear_max": 0.7081,
+          "linear_median": 0.1848,
+          "db_min": -10.5,
+          "db_max": -1.5,
+          "db_median": -7.33
+        },
+        "offsets": {
+          "-14.0": {
+            "threshold_db": -14.0,
+            "obs_dark_px": 16410,
+            "vs_worldcover_water": {
+              "dr": -1,
+              "dc": -2,
+              "f1": 0.231,
+              "intersection": 2270,
+              "ref_px": 3278,
+              "obs_px": 16410,
+              "shift_px": 2.24,
+              "shift_m": 22.4
+            },
+            "vs_osm_ghod_water": {
+              "dr": 0,
+              "dc": -1,
+              "f1": 0.296,
+              "intersection": 3788,
+              "ref_px": 9160,
+              "obs_px": 16410,
+              "shift_px": 1.0,
+              "shift_m": 10.0
+            },
+            "osm_vs_worldcover": {
+              "dr": 1,
+              "dc": 0,
+              "f1": 0.502,
+              "intersection": 3148,
+              "ref_px": 9208,
+              "obs_px": 3338,
+              "shift_px": 1.0,
+              "shift_m": 10.0
+            }
+          },
+          "-15.0": {
+            "threshold_db": -15.0,
+            "obs_dark_px": 8050,
+            "vs_worldcover_water": {
+              "dr": -1,
+              "dc": -2,
+              "f1": 0.355,
+              "intersection": 2009,
+              "ref_px": 3278,
+              "obs_px": 8050,
+              "shift_px": 2.24,
+              "shift_m": 22.4
+            },
+            "vs_osm_ghod_water": {
+              "dr": 0,
+              "dc": -1,
+              "f1": 0.373,
+              "intersection": 3212,
+              "ref_px": 9160,
+              "obs_px": 8050,
+              "shift_px": 1.0,
+              "shift_m": 10.0
+            },
+            "osm_vs_worldcover": {
+              "dr": 1,
+              "dc": 0,
+              "f1": 0.502,
+              "intersection": 3148,
+              "ref_px": 9208,
+              "obs_px": 3338,
+              "shift_px": 1.0,
+              "shift_m": 10.0
+            }
+          },
+          "-16.0": {
+            "threshold_db": -16.0,
+            "obs_dark_px": 4498,
+            "vs_worldcover_water": {
+              "dr": -1,
+              "dc": -2,
+              "f1": 0.455,
+              "intersection": 1770,
+              "ref_px": 3278,
+              "obs_px": 4498,
+              "shift_px": 2.24,
+              "shift_m": 22.4
+            },
+            "vs_osm_ghod_water": {
+              "dr": 1,
+              "dc": -2,
+              "f1": 0.403,
+              "intersection": 2740,
+              "ref_px": 9112,
+              "obs_px": 4498,
+              "shift_px": 2.24,
+              "shift_m": 22.4
+            },
+            "osm_vs_worldcover": {
+              "dr": 1,
+              "dc": 0,
+              "f1": 0.502,
+              "intersection": 3148,
+              "ref_px": 9208,
+              "obs_px": 3338,
+              "shift_px": 1.0,
+              "shift_m": 10.0
+            }
+          }
+        }
+      },
+      "TEST-A-01": {
+        "lon_lat": [
+          74.5,
+          18.5
+        ],
+        "window": [
+          6262,
+          15168,
+          512,
+          512
+        ],
+        "props": {
+          "width": 28256,
+          "height": 21570,
+          "crs": "EPSG:32643",
+          "transform": [
+            10.0,
+            0.0,
+            292970.0,
+            0.0,
+            -10.0,
+            2110760.0
+          ],
+          "dtype": "float32",
+          "nodata": -32768.0,
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        "bytes": 3420459,
+        "range_requests": 2,
+        "seconds": 1.97,
+        "gamma0_5x5": {
+          "linear_min": 0.0478,
+          "linear_max": 0.2303,
+          "linear_median": 0.1159,
+          "db_min": -13.21,
+          "db_max": -6.38,
+          "db_median": -9.36
+        },
+        "offsets": {
+          "-14.0": {
+            "threshold_db": -14.0,
+            "obs_dark_px": 16194,
+            "vs_worldcover_water": {
+              "dr": -2,
+              "dc": -3,
+              "f1": 0.583,
+              "intersection": 6815,
+              "ref_px": 7197,
+              "obs_px": 16194,
+              "shift_px": 3.61,
+              "shift_m": 36.1
+            }
+          },
+          "-15.0": {
+            "threshold_db": -15.0,
+            "obs_dark_px": 11870,
+            "vs_worldcover_water": {
+              "dr": -2,
+              "dc": -3,
+              "f1": 0.707,
+              "intersection": 6736,
+              "ref_px": 7197,
+              "obs_px": 11870,
+              "shift_px": 3.61,
+              "shift_m": 36.1
+            }
+          },
+          "-16.0": {
+            "threshold_db": -16.0,
+            "obs_dark_px": 9918,
+            "vs_worldcover_water": {
+              "dr": -2,
+              "dc": -3,
+              "f1": 0.774,
+              "intersection": 6627,
+              "ref_px": 7197,
+              "obs_px": 9918,
+              "shift_px": 3.61,
+              "shift_m": 36.1
+            }
+          }
+        }
+      },
+      "TEST-A-07": {
+        "lon_lat": [
+          74.65,
+          18.45
+        ],
+        "window": [
+          6819,
+          16751,
+          512,
+          512
+        ],
+        "props": {
+          "width": 28256,
+          "height": 21570,
+          "crs": "EPSG:32643",
+          "transform": [
+            10.0,
+            0.0,
+            292970.0,
+            0.0,
+            -10.0,
+            2110760.0
+          ],
+          "dtype": "float32",
+          "nodata": -32768.0,
+          "block_shapes": [
+            [
+              512,
+              512
+            ]
+          ]
+        },
+        "bytes": 3418407,
+        "range_requests": 2,
+        "seconds": 0.88,
+        "gamma0_5x5": {
+          "linear_min": 0.0044,
+          "linear_max": 0.0195,
+          "linear_median": 0.0073,
+          "db_min": -23.52,
+          "db_max": -17.09,
+          "db_median": -21.36
+        },
+        "offsets": {
+          "-14.0": {
+            "threshold_db": -14.0,
+            "obs_dark_px": 27302,
+            "vs_worldcover_water": {
+              "dr": -1,
+              "dc": -2,
+              "f1": 0.671,
+              "intersection": 14005,
+              "ref_px": 14463,
+              "obs_px": 27302,
+              "shift_px": 2.24,
+              "shift_m": 22.4
+            }
+          },
+          "-15.0": {
+            "threshold_db": -15.0,
+            "obs_dark_px": 21633,
+            "vs_worldcover_water": {
+              "dr": -1,
+              "dc": -2,
+              "f1": 0.766,
+              "intersection": 13827,
+              "ref_px": 14463,
+              "obs_px": 21633,
+              "shift_px": 2.24,
+              "shift_m": 22.4
+            }
+          },
+          "-16.0": {
+            "threshold_db": -16.0,
+            "obs_dark_px": 19043,
+            "vs_worldcover_water": {
+              "dr": -1,
+              "dc": -2,
+              "f1": 0.814,
+              "intersection": 13638,
+              "ref_px": 14463,
+              "obs_px": 19043,
+              "shift_px": 2.24,
+              "shift_m": 22.4
+            }
+          }
+        }
+      }
+    }
+  },
+  "crop_threshold_fraction": {
+    "threshold": 0.3,
+    "threshold_source": "PILOT DEFAULT crop-presence threshold (not calibrated)",
+    "window": "06-15 to 09-12",
+    "unit": "fraction of clear cropland 3x3 pixels (per scene, pooled over 5 plots)",
+    "talukas": {
+      "taluka_A_43QDA": {
+        "2018": {
+          "clear_cropland_pixels": 63,
+          "below_threshold_pixels": 29,
+          "fraction_below": 0.4603,
+          "clear_cropland_scene_windows": 7
+        },
+        "2019": {
+          "clear_cropland_pixels": 117,
+          "below_threshold_pixels": 81,
+          "fraction_below": 0.6923,
+          "clear_cropland_scene_windows": 13
+        },
+        "2020": {
+          "clear_cropland_pixels": 117,
+          "below_threshold_pixels": 40,
+          "fraction_below": 0.3419,
+          "clear_cropland_scene_windows": 13
+        },
+        "2021": {
+          "clear_cropland_pixels": 36,
+          "below_threshold_pixels": 9,
+          "fraction_below": 0.25,
+          "clear_cropland_scene_windows": 4
+        },
+        "2022": {
+          "clear_cropland_pixels": 0,
+          "below_threshold_pixels": 0,
+          "fraction_below": null,
+          "clear_cropland_scene_windows": 0
+        },
+        "2023": {
+          "clear_cropland_pixels": 142,
+          "below_threshold_pixels": 67,
+          "fraction_below": 0.4718,
+          "clear_cropland_scene_windows": 16
+        },
+        "2024": {
+          "clear_cropland_pixels": 36,
+          "below_threshold_pixels": 25,
+          "fraction_below": 0.6944,
+          "clear_cropland_scene_windows": 4
+        },
+        "2025": {
+          "clear_cropland_pixels": 126,
+          "below_threshold_pixels": 32,
+          "fraction_below": 0.254,
+          "clear_cropland_scene_windows": 14
+        }
+      },
+      "taluka_B_43QEA": {
+        "2018": {
+          "clear_cropland_pixels": 49,
+          "below_threshold_pixels": 34,
+          "fraction_below": 0.6939,
+          "clear_cropland_scene_windows": 6
+        },
+        "2019": {
+          "clear_cropland_pixels": 82,
+          "below_threshold_pixels": 70,
+          "fraction_below": 0.8537,
+          "clear_cropland_scene_windows": 11
+        },
+        "2020": {
+          "clear_cropland_pixels": 70,
+          "below_threshold_pixels": 20,
+          "fraction_below": 0.2857,
+          "clear_cropland_scene_windows": 9
+        },
+        "2021": {
+          "clear_cropland_pixels": 63,
+          "below_threshold_pixels": 13,
+          "fraction_below": 0.2063,
+          "clear_cropland_scene_windows": 8
+        },
+        "2022": {
+          "clear_cropland_pixels": 0,
+          "below_threshold_pixels": 0,
+          "fraction_below": null,
+          "clear_cropland_scene_windows": 0
+        },
+        "2023": {
+          "clear_cropland_pixels": 154,
+          "below_threshold_pixels": 68,
+          "fraction_below": 0.4416,
+          "clear_cropland_scene_windows": 19
+        },
+        "2024": {
+          "clear_cropland_pixels": 29,
+          "below_threshold_pixels": 1,
+          "fraction_below": 0.0345,
+          "clear_cropland_scene_windows": 4
+        },
+        "2025": {
+          "clear_cropland_pixels": 63,
+          "below_threshold_pixels": 21,
+          "fraction_below": 0.3333,
+          "clear_cropland_scene_windows": 8
+        }
+      }
+    },
+    "seconds": 59.5
+  }
+}

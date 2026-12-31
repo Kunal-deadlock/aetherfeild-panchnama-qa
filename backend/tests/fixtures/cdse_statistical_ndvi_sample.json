@@ -1,0 +1,106 @@
+{
+  "_note": "Hand-made fixture in the documented CDSE Sentinel Hub Statistical API response shape (see Statistical/Examples.html). NOT recorded from a live call: no OAuth client exists yet. Used by tests only.",
+  "status": "OK",
+  "data": [
+    {
+      "interval": {
+        "from": "2026-07-14T00:00:00Z",
+        "to": "2026-07-15T00:00:00Z"
+      },
+      "outputs": {
+        "ndvi": {
+          "bands": {
+            "B0": {
+              "stats": {
+                "min": 0.1,
+                "max": 0.7,
+                "mean": 0.4,
+                "stDev": 0.05,
+                "sampleCount": 60,
+                "noDataCount": 4
+              }
+            }
+          }
+        },
+        "ndvi_all": {
+          "bands": {
+            "B0": {
+              "stats": {
+                "min": 0.05,
+                "max": 0.7,
+                "mean": 0.38,
+                "stDev": 0.06,
+                "sampleCount": 80,
+                "noDataCount": 4
+              }
+            }
+          }
+        },
+        "cloud": {
+          "bands": {
+            "B0": {
+              "stats": {
+                "min": 0.0,
+                "max": 1.0,
+                "mean": 0.25,
+                "stDev": 0.43,
+                "sampleCount": 80,
+                "noDataCount": 4
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "interval": {
+        "from": "2026-07-19T00:00:00Z",
+        "to": "2026-07-20T00:00:00Z"
+      },
+      "outputs": {
+        "ndvi": {
+          "bands": {
+            "B0": {
+              "stats": {
+                "min": 0.3,
+                "max": 0.8,
+                "mean": 0.6,
+                "stDev": 0.04,
+                "sampleCount": 100,
+                "noDataCount": 0
+              }
+            }
+          }
+        },
+        "ndvi_all": {
+          "bands": {
+            "B0": {
+              "stats": {
+                "min": 0.3,
+                "max": 0.8,
+                "mean": 0.6,
+                "stDev": 0.04,
+                "sampleCount": 100,
+                "noDataCount": 0
+              }
+            }
+          }
+        },
+        "cloud": {
+          "bands": {
+            "B0": {
+              "stats": {
+                "min": 0.0,
+                "max": 0.0,
+                "mean": 0.0,
+                "stDev": 0.0,
+                "sampleCount": 100,
+                "noDataCount": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

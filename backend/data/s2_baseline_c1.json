@@ -1,0 +1,3631 @@
+{
+  "generated_at": "2026-12-28T23:40:21",
+  "collection": "sentinel-2-c1-l2a",
+  "window": "06-15 to 09-12 (crop-stage, same as claim)",
+  "clear_test": "3x3 10 m pixel block (30 m) around the point, >=50% clear pixels; SCL masked {0,1,3,8,9,10}",
+  "min_clear_dates_per_year": 4,
+  "min_valid_years": 3,
+  "years_considered": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2023,
+    2024,
+    2025
+  ],
+  "baseline_level": "taluka (pooled clear 3x3 observations of 5 plots; >=4 distinct clear scene dates/year)",
+  "crop_mask": {
+    "dataset": "ESA WorldCover 10 m 2021 v200 (Map), class 40 Cropland",
+    "licence": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+    "attribution": "\u00a9 ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+    "tiles": {
+      "taluka_A_43QDA": {
+        "tile": "N18E072",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N18E072_Map.tif",
+        "path": ".cache\\worldcover\\v200\\2021\\ESA_WorldCover_10m_2021_v200_N18E072_Map.tif",
+        "bytes": 125766199,
+        "cached": false
+      },
+      "taluka_B_43QEA": {
+        "tile": "N18E075",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N18E075_Map.tif",
+        "path": ".cache\\worldcover\\v200\\2021\\ESA_WorldCover_10m_2021_v200_N18E075_Map.tif",
+        "bytes": 98525091,
+        "cached": false
+      }
+    }
+  },
+  "crop_masked": true,
+  "anomaly_spread_rule": "anomaly must exceed the baseline interannual SD (baseline_sd) to count as loss evidence",
+  "retry": {
+    "attempts": 3,
+    "backoff_s": 2.0,
+    "retries": 0,
+    "recovered": 0,
+    "failed": 0
+  },
+  "plots": {
+    "taluka_A_43QDA_plot0": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 0,
+      "lon": 74.5,
+      "lat": 18.5,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2018-06-19",
+            "2018-07-19",
+            "2018-09-12"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.4953,
+            0.4139,
+            0.4551
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            12.522264,
+            57.177603,
+            87.401998
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2018-09-12",
+            "2018-06-19",
+            "2018-07-19"
+          ]
+        },
+        "2019": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2019-08-23",
+            "2019-08-28",
+            "2019-09-17"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.2058,
+            0.2153,
+            0.494
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            59.692329,
+            64.714795,
+            76.052499
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2019-08-23",
+            "2019-08-28",
+            "2019-09-17"
+          ]
+        },
+        "2020": {
+          "status": "retained",
+          "year_median_ndvi": 0.5008,
+          "clear_scenes": 5,
+          "clear_dates": [
+            "2020-06-23",
+            "2020-06-28",
+            "2020-07-08",
+            "2020-09-01",
+            "2020-09-06"
+          ],
+          "n_clear_dates": 5,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5087,
+            0.5008,
+            0.4287,
+            0.6241,
+            0.3912
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            44.66677,
+            52.721679,
+            78.200072,
+            78.820723,
+            79.719138
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2020-06-23",
+            "2020-09-06",
+            "2020-09-01",
+            "2020-07-08",
+            "2020-06-28"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2021-09-16"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5508
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            66.832674
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2021-09-16"
+          ]
+        },
+        "2023": {
+          "status": "retained",
+          "year_median_ndvi": 0.1951,
+          "clear_scenes": 5,
+          "clear_dates": [
+            "2023-06-13",
+            "2023-06-18",
+            "2023-06-23",
+            "2023-09-01",
+            "2023-09-06"
+          ],
+          "n_clear_dates": 5,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.195,
+            0.6195,
+            0.1951,
+            0.527,
+            0.1463
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            19.511624,
+            26.429746,
+            50.949812,
+            56.440461,
+            57.173491
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-06",
+            "2023-06-18",
+            "2023-09-01",
+            "2023-06-23"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2025-06-17",
+            "2025-06-22",
+            "2025-08-11"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5789,
+            0.5254,
+            0.7717
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            44.470623,
+            51.402479,
+            59.978741
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2025-06-22",
+            "2025-06-17",
+            "2025-08-11"
+          ]
+        }
+      },
+      "retained_years": [
+        2020,
+        2023
+      ],
+      "excluded_years": [
+        2018,
+        2019,
+        2021,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 4.8,
+      "platforms": {
+        "sentinel-2a": 4,
+        "sentinel-2b": 6
+      },
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_A_43QDA_plot1": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 1,
+      "lon": 74.6,
+      "lat": 18.55,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2018-06-19",
+            "2018-09-12"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.3867,
+            0.1554
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            12.522264,
+            57.177603
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2018-09-12",
+            "2018-06-19"
+          ]
+        },
+        "2019": {
+          "status": "retained",
+          "year_median_ndvi": 0.1873,
+          "clear_scenes": 4,
+          "clear_dates": [
+            "2019-06-14",
+            "2019-07-19",
+            "2019-08-28",
+            "2019-09-17"
+          ],
+          "n_clear_dates": 4,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1289,
+            0.1006,
+            0.2457,
+            0.5397
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            30.446523,
+            49.965128,
+            64.714795,
+            76.052499
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2019-07-19",
+            "2019-06-14",
+            "2019-08-28",
+            "2019-09-17"
+          ]
+        },
+        "2020": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2020-06-28"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.6247
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            79.719138
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2020-06-28"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2021-08-07"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.6325
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            69.517481
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2021-08-07"
+          ]
+        },
+        "2023": {
+          "status": "retained",
+          "year_median_ndvi": 0.665,
+          "clear_scenes": 5,
+          "clear_dates": [
+            "2023-06-13",
+            "2023-07-03",
+            "2023-07-08",
+            "2023-07-13",
+            "2023-09-06"
+          ],
+          "n_clear_dates": 5,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5823,
+            0.7703,
+            0.3904,
+            0.665,
+            0.6852
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            0.778,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            19.511624,
+            26.429746,
+            86.626798,
+            90.61994,
+            91.274881
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-06",
+            "2023-07-03",
+            "2023-07-08",
+            "2023-07-13"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2024-08-06"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5948
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            87.735653
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2024-08-06"
+          ]
+        },
+        "2025": {
+          "status": "retained",
+          "year_median_ndvi": 0.6877,
+          "clear_scenes": 5,
+          "clear_dates": [
+            "2025-06-17",
+            "2025-06-22",
+            "2025-07-12",
+            "2025-07-27",
+            "2025-09-10"
+          ],
+          "n_clear_dates": 5,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.8423,
+            0.7482,
+            0.6468,
+            0.5997,
+            0.6877
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            44.470623,
+            51.402479,
+            54.626793,
+            77.809387,
+            88.745081
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2c"
+          ],
+          "dates": [
+            "2025-06-22",
+            "2025-06-17",
+            "2025-09-10",
+            "2025-07-12",
+            "2025-07-27"
+          ]
+        }
+      },
+      "retained_years": [
+        2019,
+        2023,
+        2025
+      ],
+      "excluded_years": [
+        2018,
+        2020,
+        2021,
+        2024
+      ],
+      "missing_years": [],
+      "time_s": 1.7,
+      "platforms": {
+        "sentinel-2a": 5,
+        "sentinel-2b": 7,
+        "sentinel-2c": 2
+      },
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_A_43QDA_plot2": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 2,
+      "lon": 74.7,
+      "lat": 18.6,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2018-09-12"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.2898
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            12.522264
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2018-09-12"
+          ]
+        },
+        "2019": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2019-06-14",
+            "2019-07-19"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.7193,
+            0.1947
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            30.446523,
+            49.965128
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2019-07-19",
+            "2019-06-14"
+          ]
+        },
+        "2020": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2020-06-28",
+            "2020-09-01",
+            "2020-09-06"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.4985,
+            0.3725,
+            0.2018
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            52.721679,
+            78.200072,
+            79.719138
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2020-09-06",
+            "2020-09-01",
+            "2020-06-28"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2021-09-11"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5287
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            89.052194
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2021-09-11"
+          ]
+        },
+        "2023": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2023-06-13",
+            "2023-06-23",
+            "2023-09-11"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1834,
+            0.524,
+            0.1488
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            19.511624,
+            32.704541,
+            57.173491
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-11",
+            "2023-06-23"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2024-08-06",
+            "2024-08-11"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.2513,
+            0.2313
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            76.722491,
+            87.735653
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2024-08-11",
+            "2024-08-06"
+          ]
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2025-06-17",
+            "2025-06-22",
+            "2025-07-27"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.6535,
+            0.6429,
+            0.2963
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            44.470623,
+            51.402479,
+            88.745081
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2c"
+          ],
+          "dates": [
+            "2025-06-22",
+            "2025-06-17",
+            "2025-07-27"
+          ]
+        }
+      },
+      "retained_years": [],
+      "excluded_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 1.7,
+      "platforms": {},
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_A_43QDA_plot3": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 3,
+      "lon": 74.55,
+      "lat": 18.65,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2019": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2020": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2023": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        }
+      },
+      "retained_years": [],
+      "excluded_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 1.6,
+      "platforms": {},
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_A_43QDA_plot4": {
+      "taluka": "taluka_A_43QDA",
+      "plot_index": 4,
+      "lon": 74.65,
+      "lat": 18.45,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2018-09-12"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            -0.2393
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            12.522264
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2018-09-12"
+          ]
+        },
+        "2019": {
+          "status": "retained",
+          "year_median_ndvi": -0.0043,
+          "clear_scenes": 4,
+          "clear_dates": [
+            "2019-06-14",
+            "2019-07-19",
+            "2019-08-23",
+            "2019-09-17"
+          ],
+          "n_clear_dates": 4,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.0049,
+            0.0395,
+            -0.0134,
+            -0.0411
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            30.446523,
+            49.965128,
+            59.692329,
+            76.052499
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2019-07-19",
+            "2019-06-14",
+            "2019-08-23",
+            "2019-09-17"
+          ]
+        },
+        "2020": {
+          "status": "retained",
+          "year_median_ndvi": 0.1084,
+          "clear_scenes": 4,
+          "clear_dates": [
+            "2020-06-23",
+            "2020-06-28",
+            "2020-07-03",
+            "2020-09-01"
+          ],
+          "n_clear_dates": 4,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.2222,
+            -0.0054,
+            -0.076,
+            0.3253
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            44.66677,
+            68.100691,
+            78.200072,
+            79.719138
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2020-06-23",
+            "2020-07-03",
+            "2020-09-01",
+            "2020-06-28"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2021-08-27"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.0899
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            93.191302
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2021-08-27"
+          ]
+        },
+        "2023": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2023-08-27",
+            "2023-09-01",
+            "2023-09-11"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            -0.253,
+            0.1937,
+            0.0725
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            32.704541,
+            56.440461,
+            72.434908
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2023-09-11",
+            "2023-09-01",
+            "2023-08-27"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2024-09-05"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.0537
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            88.701671
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2024-09-05"
+          ]
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2025-06-17",
+            "2025-06-22",
+            "2025-09-10"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.0808,
+            -0.0743,
+            -0.0941
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            44.470623,
+            51.402479,
+            54.626793
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2025-06-22",
+            "2025-06-17",
+            "2025-09-10"
+          ]
+        }
+      },
+      "retained_years": [
+        2019,
+        2020
+      ],
+      "excluded_years": [
+        2018,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 1.7,
+      "platforms": {
+        "sentinel-2a": 5,
+        "sentinel-2b": 3
+      },
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_B_43QEA_plot0": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 0,
+      "lon": 75.1,
+      "lat": 18.5,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2018-09-02",
+            "2018-09-12"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1927,
+            0.2104
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            39.652684,
+            88.849264
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2018-09-12",
+            "2018-09-02"
+          ]
+        },
+        "2019": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2019-07-19",
+            "2019-08-13"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1882,
+            0.2214
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            33.896089,
+            74.898142
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2019-07-19",
+            "2019-08-13"
+          ]
+        },
+        "2020": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2020-08-07",
+            "2020-09-06",
+            "2020-09-11"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.3782,
+            0.5188,
+            0.8109
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            62.399685,
+            82.513219,
+            87.653118
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2020-09-06",
+            "2020-09-11",
+            "2020-08-07"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2021-08-12"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1565
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            56.252259
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2021-08-12"
+          ]
+        },
+        "2023": {
+          "status": "retained",
+          "year_median_ndvi": 0.3658,
+          "clear_scenes": 5,
+          "clear_dates": [
+            "2023-06-13",
+            "2023-08-22",
+            "2023-08-27",
+            "2023-09-06",
+            "2023-09-11"
+          ],
+          "n_clear_dates": 5,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1431,
+            0.3802,
+            0.3658,
+            0.3118,
+            0.3808
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            5.03037,
+            39.382094,
+            41.32604,
+            47.190437,
+            76.895392
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-11",
+            "2023-08-22",
+            "2023-09-06",
+            "2023-08-27"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2024-09-10"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5782
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            82.250178
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2024-09-10"
+          ]
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2025-06-17",
+            "2025-06-22",
+            "2025-09-10"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1935,
+            0.4971,
+            0.2743
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            44.186604,
+            59.129906,
+            61.264485
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2c"
+          ],
+          "dates": [
+            "2025-06-22",
+            "2025-09-10",
+            "2025-06-17"
+          ]
+        }
+      },
+      "retained_years": [
+        2023
+      ],
+      "excluded_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 1.5,
+      "platforms": {
+        "sentinel-2b": 3,
+        "sentinel-2a": 2
+      },
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_B_43QEA_plot1": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 1,
+      "lon": 75.2,
+      "lat": 18.55,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2018-09-12"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.3997
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            39.652684
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2018-09-12"
+          ]
+        },
+        "2019": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2019-06-14",
+            "2019-07-19"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.06,
+            0.1148
+          ],
+          "per_scene_clear_fraction": [
+            0.556,
+            1.0
+          ],
+          "per_scene_cloud": [
+            25.306061,
+            33.896089
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2019-06-14",
+            "2019-07-19"
+          ]
+        },
+        "2020": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2020-07-03"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1771
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            88.486022
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2020-07-03"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2021-09-16"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5866
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            50.404263
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2021-09-16"
+          ]
+        },
+        "2023": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2023-09-11"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.7148
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            39.382094
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2023-09-11"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2024-09-10"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5681
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            82.250178
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2024-09-10"
+          ]
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2025-06-22",
+            "2025-09-10"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1865,
+            0.5111
+          ],
+          "per_scene_clear_fraction": [
+            0.889,
+            1.0
+          ],
+          "per_scene_cloud": [
+            44.186604,
+            59.129906
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2025-06-22",
+            "2025-09-10"
+          ]
+        }
+      },
+      "retained_years": [],
+      "excluded_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 1.2,
+      "platforms": {},
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_B_43QEA_plot2": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 2,
+      "lon": 75.3,
+      "lat": 18.6,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2018-06-19"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.2365
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            43.019864
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2018-06-19"
+          ]
+        },
+        "2019": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2019-06-14",
+            "2019-07-19",
+            "2019-08-28"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.0935,
+            0.1271,
+            0.2106
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            25.306061,
+            33.896089,
+            47.302756
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2019-06-14",
+            "2019-07-19",
+            "2019-08-28"
+          ]
+        },
+        "2020": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2020-06-23",
+            "2020-07-03",
+            "2020-08-07"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.3012,
+            0.4696,
+            0.2724
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            0.889
+          ],
+          "per_scene_cloud": [
+            33.187073,
+            87.653118,
+            88.486022
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2020-06-23",
+            "2020-08-07",
+            "2020-07-03"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2021-08-07"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.4049
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            74.505699
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2021-08-07"
+          ]
+        },
+        "2023": {
+          "status": "retained",
+          "year_median_ndvi": 0.2309,
+          "clear_scenes": 4,
+          "clear_dates": [
+            "2023-06-13",
+            "2023-06-18",
+            "2023-09-06",
+            "2023-09-11"
+          ],
+          "n_clear_dates": 4,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1833,
+            0.4821,
+            0.1388,
+            0.2786
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            5.03037,
+            39.382094,
+            42.251894,
+            47.190437
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-11",
+            "2023-06-18",
+            "2023-09-06"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2024-07-02"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.3934
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            92.670697
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2024-07-02"
+          ]
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        }
+      },
+      "retained_years": [
+        2023
+      ],
+      "excluded_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 1.3,
+      "platforms": {
+        "sentinel-2b": 2,
+        "sentinel-2a": 2
+      },
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_B_43QEA_plot3": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 3,
+      "lon": 75.15,
+      "lat": 18.65,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2019": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2019-07-19"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.56
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            33.896089
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2019-07-19"
+          ]
+        },
+        "2020": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2020-06-23"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5249
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            33.187073
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2020-06-23"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2021-08-07",
+            "2021-09-16"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.433,
+            0.5814
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            50.404263,
+            74.505699
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2021-09-16",
+            "2021-08-07"
+          ]
+        },
+        "2023": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2023-06-13",
+            "2023-08-17",
+            "2023-09-06"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.2839,
+            0.3788,
+            0.6028
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            5.03037,
+            47.190437,
+            56.832749
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-06",
+            "2023-08-17"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2024-06-17"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5687
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            87.680435
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2024-06-17"
+          ]
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2025-09-10"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.6273
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            59.129906
+          ],
+          "platforms": [
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2025-09-10"
+          ]
+        }
+      },
+      "retained_years": [],
+      "excluded_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 1.4,
+      "platforms": {},
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    },
+    "taluka_B_43QEA_plot4": {
+      "taluka": "taluka_B_43QEA",
+      "plot_index": 4,
+      "lon": 75.25,
+      "lat": 18.45,
+      "years": {
+        "2018": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2018-06-19",
+            "2018-06-29"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 14,
+          "scenes_read": 14,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.3056,
+            0.1265
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            43.019864,
+            87.353396
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2018-06-19",
+            "2018-06-29"
+          ]
+        },
+        "2019": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2019-07-19",
+            "2019-08-13",
+            "2019-08-18"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1595,
+            0.1191,
+            0.2276
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            33.896089,
+            48.895067,
+            74.898142
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2019-07-19",
+            "2019-08-18",
+            "2019-08-13"
+          ]
+        },
+        "2020": {
+          "status": "excluded",
+          "reason": "only 1 distinct clear dates (<4)",
+          "clear_scenes": 1,
+          "clear_dates": [
+            "2020-06-23"
+          ],
+          "n_clear_dates": 1,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.1214
+          ],
+          "per_scene_clear_fraction": [
+            1.0
+          ],
+          "per_scene_cloud": [
+            33.187073
+          ],
+          "platforms": [
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2020-06-23"
+          ]
+        },
+        "2021": {
+          "status": "excluded",
+          "reason": "only 3 distinct clear dates (<4)",
+          "clear_scenes": 3,
+          "clear_dates": [
+            "2021-08-07",
+            "2021-08-12",
+            "2021-08-27"
+          ],
+          "n_clear_dates": 3,
+          "total_scenes": 19,
+          "scenes_read": 19,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.7062,
+            0.7602,
+            0.3568
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            56.252259,
+            74.505699,
+            78.637564
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2021-08-12",
+            "2021-08-07",
+            "2021-08-27"
+          ]
+        },
+        "2023": {
+          "status": "retained",
+          "year_median_ndvi": 0.2855,
+          "clear_scenes": 6,
+          "clear_dates": [
+            "2023-06-13",
+            "2023-06-18",
+            "2023-08-22",
+            "2023-09-01",
+            "2023-09-06",
+            "2023-09-11"
+          ],
+          "n_clear_dates": 6,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.2366,
+            0.2866,
+            0.3274,
+            0.2845,
+            0.2312,
+            0.3486
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            5.03037,
+            31.953707,
+            39.382094,
+            41.32604,
+            42.251894,
+            47.190437
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-01",
+            "2023-09-11",
+            "2023-08-22",
+            "2023-06-18",
+            "2023-09-06"
+          ]
+        },
+        "2024": {
+          "status": "excluded",
+          "reason": "only 0 distinct clear dates (<4)",
+          "clear_scenes": 0,
+          "clear_dates": [],
+          "n_clear_dates": 0,
+          "total_scenes": 20,
+          "scenes_read": 20,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [],
+          "per_scene_clear_fraction": [],
+          "per_scene_cloud": [],
+          "platforms": [],
+          "dates": []
+        },
+        "2025": {
+          "status": "excluded",
+          "reason": "only 2 distinct clear dates (<4)",
+          "clear_scenes": 2,
+          "clear_dates": [
+            "2025-07-12",
+            "2025-08-11"
+          ],
+          "n_clear_dates": 2,
+          "total_scenes": 25,
+          "scenes_read": 25,
+          "not_covering_scenes": 0,
+          "per_scene_ndvi": [
+            0.5782,
+            0.3771
+          ],
+          "per_scene_clear_fraction": [
+            1.0,
+            1.0
+          ],
+          "per_scene_cloud": [
+            61.176229,
+            72.584558
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b"
+          ],
+          "dates": [
+            "2025-08-11",
+            "2025-07-12"
+          ]
+        }
+      },
+      "retained_years": [
+        2023
+      ],
+      "excluded_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2024,
+        2025
+      ],
+      "missing_years": [],
+      "time_s": 1.3,
+      "platforms": {
+        "sentinel-2b": 4,
+        "sentinel-2a": 2
+      },
+      "same_date_checks": [],
+      "clear_test": "3x3 (10 m) block, >=50% clear pixels",
+      "cache_misses_delta": 0,
+      "crop_masked": true
+    }
+  },
+  "talukas": {
+    "taluka_A_43QDA": {
+      "taluka": "taluka_A_43QDA",
+      "level": "taluka",
+      "bbox": [
+        74.45,
+        18.4,
+        74.75,
+        18.7
+      ],
+      "clear_test": "3x3 10 m pixel block (30 m), >=50% clear pixels, >=4 distinct clear dates/year",
+      "years": {
+        "2018": {
+          "clear_observations": 7,
+          "distinct_clear_dates": [
+            "2018-06-19",
+            "2018-07-19",
+            "2018-09-12"
+          ],
+          "n_distinct_dates": 3,
+          "platform_dates": {
+            "sentinel-2a": 1,
+            "sentinel-2b": 2
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "status": "excluded",
+          "reason": "only 3 distinct clear scene dates (<4)"
+        },
+        "2019": {
+          "clear_observations": 13,
+          "distinct_clear_dates": [
+            "2019-06-14",
+            "2019-07-19",
+            "2019-08-23",
+            "2019-08-28",
+            "2019-09-17"
+          ],
+          "n_distinct_dates": 5,
+          "platform_dates": {
+            "sentinel-2a": 3,
+            "sentinel-2b": 2
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.1947,
+          "per_scene_ndvi": [
+            0.2058,
+            0.2153,
+            0.494,
+            0.1289,
+            0.1006,
+            0.2457,
+            0.5397,
+            0.7193,
+            0.1947,
+            0.0049,
+            0.0395,
+            -0.0134,
+            -0.0411
+          ],
+          "dates": [
+            "2019-08-23",
+            "2019-08-28",
+            "2019-09-17",
+            "2019-07-19",
+            "2019-06-14",
+            "2019-08-28",
+            "2019-09-17",
+            "2019-07-19",
+            "2019-06-14",
+            "2019-07-19",
+            "2019-06-14",
+            "2019-08-23",
+            "2019-09-17"
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a"
+          ]
+        },
+        "2020": {
+          "clear_observations": 13,
+          "distinct_clear_dates": [
+            "2020-06-23",
+            "2020-06-28",
+            "2020-07-03",
+            "2020-07-08",
+            "2020-09-01",
+            "2020-09-06"
+          ],
+          "n_distinct_dates": 6,
+          "platform_dates": {
+            "sentinel-2a": 3,
+            "sentinel-2b": 3
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.3912,
+          "per_scene_ndvi": [
+            0.5087,
+            0.5008,
+            0.4287,
+            0.6241,
+            0.3912,
+            0.6247,
+            0.4985,
+            0.3725,
+            0.2018,
+            0.2222,
+            -0.0054,
+            -0.076,
+            0.3253
+          ],
+          "dates": [
+            "2020-06-23",
+            "2020-09-06",
+            "2020-09-01",
+            "2020-07-08",
+            "2020-06-28",
+            "2020-06-28",
+            "2020-09-06",
+            "2020-09-01",
+            "2020-06-28",
+            "2020-06-23",
+            "2020-07-03",
+            "2020-09-01",
+            "2020-06-28"
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b"
+          ]
+        },
+        "2021": {
+          "clear_observations": 4,
+          "distinct_clear_dates": [
+            "2021-08-07",
+            "2021-08-27",
+            "2021-09-11",
+            "2021-09-16"
+          ],
+          "n_distinct_dates": 4,
+          "platform_dates": {
+            "sentinel-2a": 3,
+            "sentinel-2b": 1
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.5397,
+          "per_scene_ndvi": [
+            0.5508,
+            0.6325,
+            0.5287,
+            0.0899
+          ],
+          "dates": [
+            "2021-09-16",
+            "2021-08-07",
+            "2021-09-11",
+            "2021-08-27"
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a"
+          ]
+        },
+        "2023": {
+          "clear_observations": 16,
+          "distinct_clear_dates": [
+            "2023-06-13",
+            "2023-06-18",
+            "2023-06-23",
+            "2023-07-03",
+            "2023-07-08",
+            "2023-07-13",
+            "2023-08-27",
+            "2023-09-01",
+            "2023-09-06",
+            "2023-09-11"
+          ],
+          "n_distinct_dates": 10,
+          "platform_dates": {
+            "sentinel-2a": 4,
+            "sentinel-2b": 6
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.2928,
+          "per_scene_ndvi": [
+            0.195,
+            0.6195,
+            0.1951,
+            0.527,
+            0.1463,
+            0.5823,
+            0.7703,
+            0.3904,
+            0.665,
+            0.6852,
+            0.1834,
+            0.524,
+            0.1488,
+            -0.253,
+            0.1937,
+            0.0725
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-06",
+            "2023-06-18",
+            "2023-09-01",
+            "2023-06-23",
+            "2023-06-13",
+            "2023-09-06",
+            "2023-07-03",
+            "2023-07-08",
+            "2023-07-13",
+            "2023-06-13",
+            "2023-09-11",
+            "2023-06-23",
+            "2023-09-11",
+            "2023-09-01",
+            "2023-08-27"
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a"
+          ]
+        },
+        "2024": {
+          "clear_observations": 4,
+          "distinct_clear_dates": [
+            "2024-08-06",
+            "2024-08-11",
+            "2024-09-05"
+          ],
+          "n_distinct_dates": 3,
+          "platform_dates": {
+            "sentinel-2a": 1,
+            "sentinel-2b": 2
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            1,
+            2,
+            4
+          ],
+          "status": "excluded",
+          "reason": "only 3 distinct clear scene dates (<4)"
+        },
+        "2025": {
+          "clear_observations": 14,
+          "distinct_clear_dates": [
+            "2025-06-17",
+            "2025-06-22",
+            "2025-07-12",
+            "2025-07-27",
+            "2025-08-11",
+            "2025-09-10"
+          ],
+          "n_distinct_dates": 6,
+          "platform_dates": {
+            "sentinel-2b": 4,
+            "sentinel-2c": 2
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.6213,
+          "per_scene_ndvi": [
+            0.5789,
+            0.5254,
+            0.7717,
+            0.8423,
+            0.7482,
+            0.6468,
+            0.5997,
+            0.6877,
+            0.6535,
+            0.6429,
+            0.2963,
+            0.0808,
+            -0.0743,
+            -0.0941
+          ],
+          "dates": [
+            "2025-06-22",
+            "2025-06-17",
+            "2025-08-11",
+            "2025-06-22",
+            "2025-06-17",
+            "2025-09-10",
+            "2025-07-12",
+            "2025-07-27",
+            "2025-06-22",
+            "2025-06-17",
+            "2025-07-27",
+            "2025-06-22",
+            "2025-06-17",
+            "2025-09-10"
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2c",
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2b"
+          ]
+        }
+      },
+      "retained_years": [
+        2019,
+        2020,
+        2021,
+        2023,
+        2025
+      ],
+      "excluded_years": [
+        2018,
+        2024
+      ],
+      "missing_years": [],
+      "n_years": 5,
+      "valid_years": [
+        2019,
+        2020,
+        2021,
+        2023,
+        2025
+      ],
+      "year_medians": [
+        0.1947,
+        0.3912,
+        0.5397,
+        0.2928,
+        0.6213
+      ],
+      "baseline_median": 0.3912,
+      "baseline_sd": 0.1746,
+      "baseline_iqr": 0.2469,
+      "baseline_min": 0.1947,
+      "baseline_max": 0.6213,
+      "baseline_loo_min": 0.342,
+      "baseline_loo_max": 0.4654,
+      "crop_masked": true,
+      "baseline_ndvi": 0.3912,
+      "label": "BASELINE REAL (5 years, c1, limited, cropland-only, not crop-specific)"
+    },
+    "taluka_B_43QEA": {
+      "taluka": "taluka_B_43QEA",
+      "level": "taluka",
+      "bbox": [
+        75.05,
+        18.4,
+        75.35,
+        18.7
+      ],
+      "clear_test": "3x3 10 m pixel block (30 m), >=50% clear pixels, >=4 distinct clear dates/year",
+      "years": {
+        "2018": {
+          "clear_observations": 6,
+          "distinct_clear_dates": [
+            "2018-06-19",
+            "2018-06-29",
+            "2018-09-02",
+            "2018-09-12"
+          ],
+          "n_distinct_dates": 4,
+          "platform_dates": {
+            "sentinel-2a": 2,
+            "sentinel-2b": 2
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.2234,
+          "per_scene_ndvi": [
+            0.1927,
+            0.2104,
+            0.3997,
+            0.2365,
+            0.3056,
+            0.1265
+          ],
+          "dates": [
+            "2018-09-12",
+            "2018-09-02",
+            "2018-09-12",
+            "2018-06-19",
+            "2018-06-19",
+            "2018-06-29"
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b"
+          ]
+        },
+        "2019": {
+          "clear_observations": 11,
+          "distinct_clear_dates": [
+            "2019-06-14",
+            "2019-07-19",
+            "2019-08-13",
+            "2019-08-18",
+            "2019-08-28"
+          ],
+          "n_distinct_dates": 5,
+          "platform_dates": {
+            "sentinel-2a": 3,
+            "sentinel-2b": 2
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.1595,
+          "per_scene_ndvi": [
+            0.1882,
+            0.2214,
+            0.06,
+            0.1148,
+            0.0935,
+            0.1271,
+            0.2106,
+            0.56,
+            0.1595,
+            0.1191,
+            0.2276
+          ],
+          "dates": [
+            "2019-07-19",
+            "2019-08-13",
+            "2019-06-14",
+            "2019-07-19",
+            "2019-06-14",
+            "2019-07-19",
+            "2019-08-28",
+            "2019-07-19",
+            "2019-07-19",
+            "2019-08-18",
+            "2019-08-13"
+          ],
+          "platforms": [
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b"
+          ]
+        },
+        "2020": {
+          "clear_observations": 9,
+          "distinct_clear_dates": [
+            "2020-06-23",
+            "2020-07-03",
+            "2020-08-07",
+            "2020-09-06",
+            "2020-09-11"
+          ],
+          "n_distinct_dates": 5,
+          "platform_dates": {
+            "sentinel-2a": 3,
+            "sentinel-2b": 2
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.3782,
+          "per_scene_ndvi": [
+            0.3782,
+            0.5188,
+            0.8109,
+            0.1771,
+            0.3012,
+            0.4696,
+            0.2724,
+            0.5249,
+            0.1214
+          ],
+          "dates": [
+            "2020-09-06",
+            "2020-09-11",
+            "2020-08-07",
+            "2020-07-03",
+            "2020-06-23",
+            "2020-08-07",
+            "2020-07-03",
+            "2020-06-23",
+            "2020-06-23"
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a"
+          ]
+        },
+        "2021": {
+          "clear_observations": 8,
+          "distinct_clear_dates": [
+            "2021-08-07",
+            "2021-08-12",
+            "2021-08-27",
+            "2021-09-16"
+          ],
+          "n_distinct_dates": 4,
+          "platform_dates": {
+            "sentinel-2a": 3,
+            "sentinel-2b": 1
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.5072,
+          "per_scene_ndvi": [
+            0.1565,
+            0.5866,
+            0.4049,
+            0.433,
+            0.5814,
+            0.7062,
+            0.7602,
+            0.3568
+          ],
+          "dates": [
+            "2021-08-12",
+            "2021-09-16",
+            "2021-08-07",
+            "2021-09-16",
+            "2021-08-07",
+            "2021-08-12",
+            "2021-08-07",
+            "2021-08-27"
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ]
+        },
+        "2023": {
+          "clear_observations": 19,
+          "distinct_clear_dates": [
+            "2023-06-13",
+            "2023-06-18",
+            "2023-08-17",
+            "2023-08-22",
+            "2023-08-27",
+            "2023-09-01",
+            "2023-09-06",
+            "2023-09-11"
+          ],
+          "n_distinct_dates": 8,
+          "platform_dates": {
+            "sentinel-2a": 4,
+            "sentinel-2b": 4
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.3118,
+          "per_scene_ndvi": [
+            0.1431,
+            0.3802,
+            0.3658,
+            0.3118,
+            0.3808,
+            0.7148,
+            0.1833,
+            0.4821,
+            0.1388,
+            0.2786,
+            0.2839,
+            0.3788,
+            0.6028,
+            0.2366,
+            0.2866,
+            0.3274,
+            0.2845,
+            0.2312,
+            0.3486
+          ],
+          "dates": [
+            "2023-06-13",
+            "2023-09-11",
+            "2023-08-22",
+            "2023-09-06",
+            "2023-08-27",
+            "2023-09-11",
+            "2023-06-13",
+            "2023-09-11",
+            "2023-06-18",
+            "2023-09-06",
+            "2023-06-13",
+            "2023-09-06",
+            "2023-08-17",
+            "2023-06-13",
+            "2023-09-01",
+            "2023-09-11",
+            "2023-08-22",
+            "2023-06-18",
+            "2023-09-06"
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2a",
+            "sentinel-2a"
+          ]
+        },
+        "2024": {
+          "clear_observations": 4,
+          "distinct_clear_dates": [
+            "2024-06-17",
+            "2024-07-02",
+            "2024-09-10"
+          ],
+          "n_distinct_dates": 3,
+          "platform_dates": {
+            "sentinel-2a": 2,
+            "sentinel-2b": 1
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "status": "excluded",
+          "reason": "only 3 distinct clear scene dates (<4)"
+        },
+        "2025": {
+          "clear_observations": 8,
+          "distinct_clear_dates": [
+            "2025-06-17",
+            "2025-06-22",
+            "2025-07-12",
+            "2025-08-11",
+            "2025-09-10"
+          ],
+          "n_distinct_dates": 5,
+          "platform_dates": {
+            "sentinel-2b": 4,
+            "sentinel-2c": 1
+          },
+          "total_plots": 5,
+          "plots_with_clear_scenes": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "status": "retained",
+          "year_median_ndvi": 0.4371,
+          "per_scene_ndvi": [
+            0.1935,
+            0.4971,
+            0.2743,
+            0.1865,
+            0.5111,
+            0.6273,
+            0.5782,
+            0.3771
+          ],
+          "dates": [
+            "2025-06-22",
+            "2025-09-10",
+            "2025-06-17",
+            "2025-06-22",
+            "2025-09-10",
+            "2025-09-10",
+            "2025-08-11",
+            "2025-07-12"
+          ],
+          "platforms": [
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2c",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b",
+            "sentinel-2b"
+          ]
+        }
+      },
+      "retained_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2025
+      ],
+      "excluded_years": [
+        2024
+      ],
+      "missing_years": [],
+      "n_years": 6,
+      "valid_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2025
+      ],
+      "year_medians": [
+        0.2234,
+        0.1595,
+        0.3782,
+        0.5072,
+        0.3118,
+        0.4371
+      ],
+      "baseline_median": 0.345,
+      "baseline_sd": 0.1309,
+      "baseline_iqr": 0.1769,
+      "baseline_min": 0.1595,
+      "baseline_max": 0.5072,
+      "baseline_loo_min": 0.3118,
+      "baseline_loo_max": 0.3782,
+      "crop_masked": true,
+      "baseline_ndvi": 0.345,
+      "label": "BASELINE REAL (6 years, c1, limited, cropland-only, not crop-specific)"
+    }
+  },
+  "bias_report": {
+    "taluka_A_43QDA": {
+      "normal_mm": 250.104,
+      "normal_prov": {
+        "source": "CHIRPS v3",
+        "version": "v3.0",
+        "acquisition_window": "2026-06-15 to 2026-09-12",
+        "adapter": "chirps-live",
+        "dataset": "CHIRPS v3.0 \u2014 pentad totals for full pentads, daily rnl for partial edge pentads (range reads on COGs)",
+        "unit": "mm",
+        "licence": "CC BY 4.0 (Climate Hazards Center, UCSB)",
+        "baseline_source": "CHIRPS v3",
+        "baseline_period": "1991-2020",
+        "baseline_years": [
+          1991,
+          1992,
+          1993,
+          1994,
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "baseline_years_count": 30,
+        "baseline_missing_years": [],
+        "baseline_method": "mean of same calendar window over the CHIRPS v3 normal period (pentad/daily COG range reads; one bounding block per file; per-pixel disk cache with no TTL)",
+        "baseline_data_status": "final",
+        "normal_cache": "hit"
+      },
+      "year_totals": {
+        "2018": 155.536,
+        "2019": 209.31,
+        "2020": 285.927,
+        "2021": 316.16,
+        "2023": 189.19,
+        "2024": 216.245,
+        "2025": 173.944
+      },
+      "retained_anomalies": [
+        [
+          2019,
+          209.31,
+          -0.16310814701084353
+        ],
+        [
+          2020,
+          285.927,
+          0.1432324153152289
+        ],
+        [
+          2021,
+          316.16,
+          0.26411412852253463
+        ],
+        [
+          2023,
+          189.19,
+          -0.24355468125259896
+        ],
+        [
+          2025,
+          173.944,
+          -0.3045133224578576
+        ]
+      ],
+      "excluded_anomalies": [
+        [
+          2018,
+          155.536,
+          -0.3781147042830183
+        ],
+        [
+          2024,
+          216.245,
+          -0.13537968205226628
+        ]
+      ],
+      "missing_anomalies": [],
+      "retained_mean_anom": -0.06076592137670731,
+      "excluded_mean_anom": -0.2567471931676423,
+      "missing_mean_anom": null
+    },
+    "taluka_B_43QEA": {
+      "normal_mm": 379.59,
+      "normal_prov": {
+        "source": "CHIRPS v3",
+        "version": "v3.0",
+        "acquisition_window": "2026-06-15 to 2026-09-12",
+        "adapter": "chirps-live",
+        "dataset": "CHIRPS v3.0 \u2014 pentad totals for full pentads, daily rnl for partial edge pentads (range reads on COGs)",
+        "unit": "mm",
+        "licence": "CC BY 4.0 (Climate Hazards Center, UCSB)",
+        "baseline_source": "CHIRPS v3",
+        "baseline_period": "1991-2020",
+        "baseline_years": [
+          1991,
+          1992,
+          1993,
+          1994,
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "baseline_years_count": 30,
+        "baseline_missing_years": [],
+        "baseline_method": "mean of same calendar window over the CHIRPS v3 normal period (pentad/daily COG range reads; one bounding block per file; per-pixel disk cache with no TTL)",
+        "baseline_data_status": "final",
+        "normal_cache": "hit"
+      },
+      "year_totals": {
+        "2018": 282.915,
+        "2019": 317.551,
+        "2020": 422.395,
+        "2021": 454.938,
+        "2023": 328.001,
+        "2024": 380.464,
+        "2025": 270.409
+      },
+      "retained_anomalies": [
+        [
+          2018,
+          282.915,
+          -0.2546826839484706
+        ],
+        [
+          2019,
+          317.551,
+          -0.1634368660923628
+        ],
+        [
+          2020,
+          422.395,
+          0.1127664058589531
+        ],
+        [
+          2021,
+          454.938,
+          0.1984983798308702
+        ],
+        [
+          2023,
+          328.001,
+          -0.1359071629916489
+        ],
+        [
+          2025,
+          270.409,
+          -0.2876287573434495
+        ]
+      ],
+      "excluded_anomalies": [
+        [
+          2024,
+          380.464,
+          0.0023024842593325
+        ]
+      ],
+      "missing_anomalies": [],
+      "retained_mean_anom": -0.08839844744768476,
+      "excluded_mean_anom": 0.0023024842593325,
+      "missing_mean_anom": null
+    }
+  },
+  "totals": {
+    "plots": 10,
+    "cache_misses_total": 0,
+    "time_s": 18.2
+  }
+}

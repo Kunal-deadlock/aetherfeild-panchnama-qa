@@ -1,0 +1,187 @@
+{
+  "fixture_note": "Recorded 2026-12-31 from Earth Search sentinel-2-c1-l2a COGs (no network for SCL reads; real scene metadata and real SCL pixel values at the TEST plot points). Window 2026-08-10..2026-09-09 (30-day cap), claim date 2026-09-09.",
+  "claim_date": "2026-09-09",
+  "window_start": "2026-08-10",
+  "plots": {
+    "A-02": {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.6,
+          18.55
+        ]
+      },
+      "candidates": [
+        {
+          "id": "S2B_T43QDA_20260905T053806_L2A",
+          "datetime": "2026-09-05T05:43:50.355000Z",
+          "cloud_cover": 54.572046,
+          "scl_value": 7,
+          "scl_clear_fraction": 1.0
+        },
+        {
+          "id": "S2C_T43QDA_20260831T053602_L2A",
+          "datetime": "2026-08-31T05:43:50.943000Z",
+          "cloud_cover": 65.376544,
+          "scl_value": 5,
+          "scl_clear_fraction": 1.0
+        },
+        {
+          "id": "S2B_T43QDA_20260826T053640_L2A",
+          "datetime": "2026-08-26T05:43:49.998000Z",
+          "cloud_cover": 46.383104,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2A_T43QDA_20260823T053532_L2A",
+          "datetime": "2026-08-23T05:44:07.858000Z",
+          "cloud_cover": 92.665797,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2C_T43QDA_20260821T053605_L2A",
+          "datetime": "2026-08-21T05:43:49.986000Z",
+          "cloud_cover": 74.100465,
+          "scl_value": 7,
+          "scl_clear_fraction": 1.0
+        },
+        {
+          "id": "S2B_T43QDA_20260816T053554_L2A",
+          "datetime": "2026-08-16T05:43:50.531000Z",
+          "cloud_cover": 99.100578,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2C_T43QDA_20260811T053520_L2A",
+          "datetime": "2026-08-11T05:43:52.505000Z",
+          "cloud_cover": 86.081213,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        }
+      ]
+    },
+    "A-03": {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.7,
+          18.6
+        ]
+      },
+      "candidates": [
+        {
+          "id": "S2B_T43QDA_20260905T053806_L2A",
+          "datetime": "2026-09-05T05:43:50.355000Z",
+          "cloud_cover": 54.572046,
+          "scl_value": 5,
+          "scl_clear_fraction": 1.0
+        },
+        {
+          "id": "S2C_T43QDA_20260831T053602_L2A",
+          "datetime": "2026-08-31T05:43:50.943000Z",
+          "cloud_cover": 65.376544,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2B_T43QDA_20260826T053640_L2A",
+          "datetime": "2026-08-26T05:43:49.998000Z",
+          "cloud_cover": 46.383104,
+          "scl_value": 3,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2A_T43QDA_20260823T053532_L2A",
+          "datetime": "2026-08-23T05:44:07.858000Z",
+          "cloud_cover": 92.665797,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2C_T43QDA_20260821T053605_L2A",
+          "datetime": "2026-08-21T05:43:49.986000Z",
+          "cloud_cover": 74.100465,
+          "scl_value": 5,
+          "scl_clear_fraction": 1.0
+        },
+        {
+          "id": "S2B_T43QDA_20260816T053554_L2A",
+          "datetime": "2026-08-16T05:43:50.531000Z",
+          "cloud_cover": 99.100578,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2C_T43QDA_20260811T053520_L2A",
+          "datetime": "2026-08-11T05:43:52.505000Z",
+          "cloud_cover": 86.081213,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        }
+      ]
+    },
+    "A-09": {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.68,
+          18.66
+        ]
+      },
+      "candidates": [
+        {
+          "id": "S2B_T43QDA_20260905T053806_L2A",
+          "datetime": "2026-09-05T05:43:50.355000Z",
+          "cloud_cover": 54.572046,
+          "scl_value": 5,
+          "scl_clear_fraction": 1.0
+        },
+        {
+          "id": "S2C_T43QDA_20260831T053602_L2A",
+          "datetime": "2026-08-31T05:43:50.943000Z",
+          "cloud_cover": 65.376544,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2B_T43QDA_20260826T053640_L2A",
+          "datetime": "2026-08-26T05:43:49.998000Z",
+          "cloud_cover": 46.383104,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2A_T43QDA_20260823T053532_L2A",
+          "datetime": "2026-08-23T05:44:07.858000Z",
+          "cloud_cover": 92.665797,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2C_T43QDA_20260821T053605_L2A",
+          "datetime": "2026-08-21T05:43:49.986000Z",
+          "cloud_cover": 74.100465,
+          "scl_value": 4,
+          "scl_clear_fraction": 1.0
+        },
+        {
+          "id": "S2B_T43QDA_20260816T053554_L2A",
+          "datetime": "2026-08-16T05:43:50.531000Z",
+          "cloud_cover": 99.100578,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        },
+        {
+          "id": "S2C_T43QDA_20260811T053520_L2A",
+          "datetime": "2026-08-11T05:43:52.505000Z",
+          "cloud_cover": 86.081213,
+          "scl_value": 9,
+          "scl_clear_fraction": 0.0
+        }
+      ]
+    }
+  }
+}

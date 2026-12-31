@@ -1,0 +1,29 @@
+AetherField — research prototype
+Copyright (c) 2026 AetherField contributors
+
+This repository contains source code and small recorded test fixtures. It
+does not contain real farmer, plot, claimant, or claim data. All claim
+examples and offline sample rasters are SYNTHETIC / FICTIONAL.
+
+Third-party software:
+- Leaflet 1.9.4 (dashboard/leaflet/): BSD-2-Clause licence; see
+  dashboard/leaflet/LICENSE.
+
+Data sources and attribution:
+- Copernicus Sentinel-1 and Sentinel-2 data: © Copernicus data (year of
+  acquisition), Copernicus Sentinel data. Free and open under the Copernicus
+  data licence; attribution required.
+- ESA WorldCover 2021 v200: © ESA WorldCover project 2021 / Contains modified
+  Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+  Licence CC BY 4.0.
+- CHIRPS v3.0: Climate Hazards Center, University of California, Santa
+  Barbara. Licence CC BY 4.0.
+- ERA5-Land: Copernicus Climate Change Service (C3S) climate data; licence
+  requires attribution and acceptance of the dataset terms.
+- NISAR L4 soil moisture: Bhoonidhi / NRSC; not included as data; access
+  needs registration and terms acceptance.
+- OpenStreetMap: © OpenStreetMap contributors, Open Database Licence (ODbL);
+  used only by an optional diagnostic.
+
+See docs/LICENSES.md for the full table. The project licence is a placeholder
+until the owner selects one; see LICENSE.
